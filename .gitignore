@@ -1,0 +1,39 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*credentials*.json
+*service-account*.json
+*service_account*.json
+*.tfstate*
+*.tfvars
+.terraform/
+.gcloud/
+
+# Local runtimes and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.adk/
+.DS_Store
+node_modules/
+
+# Private inputs and evaluation outputs
+*.log
+*.evalset.json
+*.db
+runs/
+outputs/
+tools_data/
+reports/
+private/
+best_criteria_submission.txt
+
+out/
+*.eval.json
+*submission*.json
+judge_model.json
